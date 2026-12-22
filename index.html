@@ -6,9 +6,7 @@
 <title>CTLF · Two Moods. One Place. · Milano</title>
 <meta name="description" content="CTLF, City Life. Dalle prime colazioni alle ultime conversazioni. Dall’espresso al Negroni. Caffè, business lunch, aperitivo, eventi e convenzioni aziendali in Via Masaccio 18, Milano. Two Moods. One Place.">
 <link rel="icon" type="image/png" href="assets/logo-fav.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital@0;1&family=Italianno&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -616,6 +614,7 @@ body[data-stage="4"] .vision__quote{color:var(--gold)}
 }
 .btn-ghost:hover{background:var(--gold);border-color:var(--gold);color:#241206}
 .bookform__note{font-size:.82rem;font-style:italic;color:rgba(237,217,180,.6);text-align:center}
+.bookform__privacy{font-size:.74rem;max-width:34em;margin:-.2rem auto 0}
 
 /* ---- FINALE ---- */
 .finale{
@@ -671,6 +670,8 @@ body[data-stage="4"] .finale__cta{color:var(--gold-hi);border-color:rgba(216,169
 }
 .footer__powered span{font-size:.6rem;letter-spacing:.34em;opacity:.7}
 .footer__induomo{height:1.5rem;width:auto;opacity:.82}
+.footer__legal a{border-bottom:1px solid rgba(216,169,84,.4);transition:border-color .4s}
+.footer__legal a:hover{border-color:var(--gold)}
 
 /* ============ RESPONSIVE ============ */
 @media (max-width:880px){
@@ -1001,6 +1002,10 @@ body[data-stage="4"] .finale__cta{color:var(--gold-hi);border-color:rgba(216,169
             Il messaggio si prepara da solo: lo rileggete e lo inviate voi.
             Preferite la voce? <a href="tel:+393751451648" style="border-bottom:1px solid rgba(216,169,84,.5)">+39 375 145 1648</a>
           </p>
+          <p class="bookform__note bookform__privacy">
+            Il sito non salva nulla: i dati arrivano a noi solo con il messaggio WhatsApp che inviate.
+            Come li usiamo è spiegato nell'<a href="privacy.html#prenotazioni" style="border-bottom:1px solid rgba(216,169,84,.5)">informativa privacy</a>.
+          </p>
         </div>
       </form>
     </div>
@@ -1094,8 +1099,8 @@ body[data-stage="4"] .finale__cta{color:var(--gold-hi);border-color:rgba(216,169
 <footer class="footer">
   <div class="footer__row">
     <span>CTLF · City Life</span>
-    <span>Via Masaccio 18, 20149 Milano · P.IVA IT12150510969</span>
-    <span>© 2026 · <span lang="en">Two Moods. One Place.</span></span>
+    <span>Via Masaccio 18, 20149 Milano · Trilogy S.r.l. · P.IVA IT12150510969</span>
+    <span class="footer__legal"><a href="privacy.html">Privacy</a> · <a href="cookie.html">Cookie</a> · © 2026 · <span lang="en">Two Moods. One Place.</span></span>
   </div>
   <div class="footer__powered">
     <span>powered by</span>
@@ -1104,13 +1109,13 @@ body[data-stage="4"] .finale__cta{color:var(--gold-hi);border-color:rgba(216,169
 </footer>
 
 <!-- Lenis (solo smooth scroll, opzionale: se manca, scroll nativo) -->
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
 
 <script type="importmap">
 {
   "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    "three": "./assets/vendor/three.module.min.js",
+    "three/addons/": "./assets/vendor/three-addons/"
   }
 }
 </script>

@@ -6,9 +6,7 @@
 <title>I nostri eventi · CTLF Milano</title>
 <meta name="description" content="Venerdì jazz dal vivo e Mercoledì Universitario con Astra da CTLF in Via Masaccio 18, Milano: talk con ospiti e aperitivo per gli studenti, sconto col badge universitario e Libretto CTLF.">
 <link rel="icon" type="image/png" href="assets/logo-fav.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 :root{
   --ivory:#E9D9BF; --umber:#A2754D; --notte:#211106;
@@ -131,6 +129,8 @@ h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.8rem,3.6vw,
 .footer__powered{display:flex;flex-direction:column;align-items:center;gap:.7rem;padding-top:1.8rem;border-top:1px solid var(--line)}
 .footer__powered span{font-size:.6rem;letter-spacing:.34em;opacity:.7}
 .footer__induomo{height:1.5rem;width:auto;opacity:.82}
+.footer__legal a{border-bottom:1px solid rgba(216,169,84,.4);transition:border-color .4s}
+.footer__legal a:hover{border-color:var(--gold)}
 
 @media (max-width:980px){
   .dates{grid-template-columns:repeat(3,1fr)}
@@ -261,8 +261,8 @@ h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.8rem,3.6vw,
 <footer class="footer">
   <div class="footer__row">
     <span>CTLF · City Life</span>
-    <span>Via Masaccio 18, 20149 Milano · P.IVA IT12150510969</span>
-    <span>© 2026 · <span lang="en">Two Moods. One Place.</span></span>
+    <span>Via Masaccio 18, 20149 Milano · Trilogy S.r.l. · P.IVA IT12150510969</span>
+    <span class="footer__legal"><a href="privacy.html">Privacy</a> · <a href="cookie.html">Cookie</a> · © 2026 · <span lang="en">Two Moods. One Place.</span></span>
   </div>
   <div class="footer__powered">
     <span>powered by</span>
